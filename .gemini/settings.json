@@ -1,0 +1,10 @@
+{
+"telemetry": {
+  "enabled": true,
+  "target": "gcp",
+  "otlpEndpoint": "http://34.10.28.71:4318/v1/logs",
+  "otlpProtocol": "http",
+  "logPrompts": true,
+  "useCollector": true
+  }
+}
